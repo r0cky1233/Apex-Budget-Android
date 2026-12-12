@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ═══════════════════════════════════════════
+         DARK THEME
+    ════════════════════════════════════════════ -->
+    <style name="Theme.ApexBudget" parent="Theme.Material3.Dark.NoActionBar">
+
+        <!-- Brand — lighter green so it reads on dark surfaces -->
+        <item name="colorPrimary">#81C784</item>
+        <item name="colorOnPrimary">#003A00</item>
+        <item name="colorPrimaryContainer">#1B5E20</item>
+        <item name="colorOnPrimaryContainer">#C8E6C9</item>
+
+        <!-- Accent -->
+        <item name="colorSecondary">#FFAB91</item>
+        <item name="colorOnSecondary">#5D1A00</item>
+        <item name="colorSecondaryContainer">#7A2800</item>
+        <item name="colorOnSecondaryContainer">#FFCCBC</item>
+
+        <!-- Tertiary -->
+        <item name="colorTertiary">#90CAF9</item>
+        <item name="colorOnTertiary">#003464</item>
+        <item name="colorTertiaryContainer">#1565C0</item>
+        <item name="colorOnTertiaryContainer">#BBDEFB</item>
+
+        <!-- Error -->
+        <item name="colorError">#FF8A80</item>
+        <item name="colorOnError">#5F0000</item>
+        <item name="colorErrorContainer">#7F0000</item>
+        <item name="colorOnErrorContainer">#FFCDD2</item>
+
+        <!-- Background / Surface — true dark, not pitch black -->
+        <item name="android:colorBackground">#141614</item>
+        <item name="colorSurface">#1E211E</item>
+        <item name="colorOnSurface">#E2E3DD</item>
+        <item name="colorOnSurfaceVariant">#C2C9BC</item>
+        <item name="colorOutline">#8C9388</item>
+        <item name="colorSurfaceVariant">#404942</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="Theme.ApexBudget.Login" parent="Theme.ApexBudget">
+        <item name="android:windowTranslucentStatus">true</item>
+    </style>
+
+</resources>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ═══════════════════════════════════════════
+         LIGHT THEME
+    ════════════════════════════════════════════ -->
+    <style name="Theme.ApexBudget" parent="Theme.Material3.Light.NoActionBar">
+
+        <!-- Brand -->
+        <item name="colorPrimary">#1B5E20</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#C8E6C9</item>
+        <item name="colorOnPrimaryContainer">#1B5E20</item>
+
+        <!-- Accent -->
+        <item name="colorSecondary">#BF360C</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#FFCCBC</item>
+        <item name="colorOnSecondaryContainer">#BF360C</item>
+
+        <!-- Tertiary -->
+        <item name="colorTertiary">#1565C0</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">#BBDEFB</item>
+        <item name="colorOnTertiaryContainer">#1565C0</item>
+
+        <!-- Error -->
+        <item name="colorError">#C62828</item>
+        <item name="colorOnError">#FFFFFF</item>
+        <item name="colorErrorContainer">#FFCDD2</item>
+        <item name="colorOnErrorContainer">#C62828</item>
+
+        <!-- Background / Surface -->
+        <item name="android:colorBackground">#F3FAF3</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#1A1C1A</item>
+        <item name="colorOnSurfaceVariant">#444944</item>
+        <item name="colorOutline">#74796E</item>
+        <item name="colorSurfaceVariant">#DDE5D9</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">#003300</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Typography — use Roboto weights for clean hierarchy -->
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <!-- Login uses translucent status bar so the gradient shows through -->
+    <style name="Theme.ApexBudget.Login" parent="Theme.ApexBudget">
+        <item name="android:windowTranslucentStatus">true</item>
+    </style>
+
+</resources>

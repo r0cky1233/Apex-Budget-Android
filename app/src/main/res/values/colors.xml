@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand: deep forest green -->
+    <color name="apex_primary">#1B5E20</color>
+    <color name="apex_primary_dark">#003300</color>
+    <color name="apex_primary_light">#4CAF50</color>
+    <color name="apex_primary_container">#C8E6C9</color>
+    <color name="apex_on_primary">#FFFFFF</color>
+    <color name="apex_on_primary_container">#1B5E20</color>
+
+    <!-- Accent: gold/amber -->
+    <color name="apex_secondary">#E65100</color>
+    <color name="apex_secondary_container">#FFE0B2</color>
+    <color name="apex_on_secondary">#FFFFFF</color>
+
+    <!-- Surfaces -->
+    <color name="apex_background">#F1F8F1</color>
+    <color name="apex_surface">#FFFFFF</color>
+    <color name="apex_surface_variant">#F5F5F5</color>
+    <color name="apex_on_surface">#1C1B1F</color>
+    <color name="apex_on_surface_variant">#49454F</color>
+    <color name="apex_outline">#79747E</color>
+
+    <!-- Error -->
+    <color name="apex_error">#D32F2F</color>
+    <color name="apex_on_error">#FFFFFF</color>
+
+    <!-- Spend status -->
+    <color name="spend_safe">#2E7D32</color>
+    <color name="spend_warn">#F57F17</color>
+    <color name="spend_danger">#C62828</color>
+
+    <!-- Category colors -->
+    <color name="cat_groceries">#2E7D32</color>
+    <color name="cat_transport">#1565C0</color>
+    <color name="cat_entertainment">#6A1B9A</color>
+    <color name="cat_utilities">#E65100</color>
+    <color name="cat_education">#00695C</color>
+    <color name="cat_health">#B71C1C</color>
+    <color name="cat_clothing">#880E4F</color>
+    <color name="cat_other">#37474F</color>
+</resources>

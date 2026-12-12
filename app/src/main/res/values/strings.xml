@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ApexBudget</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="history">History</string>
+    <string name="settings">Settings</string>
+    <string name="add_expense">Add Expense</string>
+    <string name="remaining_balance">Remaining Balance</string>
+    <string name="monthly_income">Monthly Income</string>
+    <string name="total_spent">Total Spent</string>
+    <string name="this_months_spending">This Month\'s Spending</string>
+    <string name="transaction_saved">Transaction saved!</string>
+    <string name="settings_saved">Settings saved!</string>
+    <string name="no_transactions">No transactions yet.\nAdd one from the Dashboard!</string>
+    <string name="camera_permission_denied">Camera permission denied</string>
+</resources>
